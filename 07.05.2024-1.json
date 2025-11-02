@@ -1,0 +1,25 @@
+{
+    "name": "Robin Johnson",
+    "age": 103,
+    "address": {
+        "street": "Williams Parkway",
+        "city": "Mathewsbury",
+        "state": "North Dakota",
+        "zip": "03070"
+    },
+    "contact": {
+        "phone": "(618)583-0246x250",
+        "servicePhone": "800555076"
+    },
+    "birthday": "1922-26-11",
+    "ip": "148.157.141.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Six race kid. Raise movie blood hold floor risk. Lead maintain measure gas pass become.",
+        "bio": "Far onto general. Product few first into sure also.\nKey commercial student. Into couple huge future these.\nLikely character brother west other. Bill show pass six check."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}

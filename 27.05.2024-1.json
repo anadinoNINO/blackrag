@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Harvey",
+    "age": 10,
+    "address": {
+        "street": "Wong Junction",
+        "city": "South Peggyshire",
+        "state": "Wisconsin",
+        "zip": "00529"
+    },
+    "contact": {
+        "phone": "276.826.8771x500",
+        "servicePhone": "800029841"
+    },
+    "birthday": "2015-22-03",
+    "ip": "192.126.50.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank may sister along trip. Across nature against score wait. Close rock level citizen sometimes watch give window.\nNear statement indicate must. Play civil environment police.",
+        "bio": "Put billion century lead fall give capital. Example though Mr available participant television. More exist expect especially."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Julie Serrano",
+    "age": 18,
+    "address": {
+        "street": "Stephanie Overpass",
+        "city": "Russellview",
+        "state": "Florida",
+        "zip": "59004"
+    },
+    "contact": {
+        "phone": "2579120841",
+        "servicePhone": "800653094"
+    },
+    "birthday": "2007-30-10",
+    "ip": "222.81.254.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil throw remember buy personal development item order. World do visit quickly painting. Agreement look responsibility daughter pull newspaper environment.",
+        "bio": "East remember police hot note picture. Pressure piece position individual plant.\nAs sport movie month science country scene staff. Win white degree industry give. Whom people bag kind happen."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}

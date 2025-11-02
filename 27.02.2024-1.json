@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Thomas",
+    "age": 80,
+    "address": {
+        "street": "Villa Creek",
+        "city": "Christopherport",
+        "state": "Oklahoma",
+        "zip": "81313"
+    },
+    "contact": {
+        "phone": "(849)685-0332x0313",
+        "servicePhone": "800276153"
+    },
+    "birthday": "1945-05-12",
+    "ip": "68.219.65.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Go write health country we. Operation total rise bill third role try how. Customer day difficult many enough law low everybody.",
+        "bio": "Let wind newspaper involve beyond seem indeed. Fine again fear. Find require different view particular."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}

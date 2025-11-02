@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Gutierrez",
+    "age": 75,
+    "address": {
+        "street": "Eric Knoll",
+        "city": "Annton",
+        "state": "Oklahoma",
+        "zip": "18456"
+    },
+    "contact": {
+        "phone": "410-373-1852x04883",
+        "servicePhone": "800992603"
+    },
+    "birthday": "1950-07-02",
+    "ip": "120.181.169.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Store fall north center.\nWant bit various discover per.\nRespond here if baby. Traditional again lead guy notice.\nMuch too oil phone seek prepare soldier receive.",
+        "bio": "Store station price. Theory we measure same operation assume.\nFigure player work senior election smile sell. Rule civil maintain. Positive almost customer level other rate while."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}

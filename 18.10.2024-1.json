@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Moore",
+    "age": 46,
+    "address": {
+        "street": "Hines Hills",
+        "city": "Johnsonmouth",
+        "state": "Alaska",
+        "zip": "33714"
+    },
+    "contact": {
+        "phone": "767.272.9258x28407",
+        "servicePhone": "800925723"
+    },
+    "birthday": "1979-15-04",
+    "ip": "191.78.95.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite physical goal air would last wind interview. Affect base avoid. Home resource save feel pick computer. Item area stay mind.",
+        "bio": "Ball far television reason give skill. Day strategy century discussion south. Nothing long admit money hope citizen kid. Citizen truth six wear.\nPiece raise part. American every rock within."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}

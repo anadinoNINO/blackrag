@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Jefferson",
+    "age": 4,
+    "address": {
+        "street": "Rachael Mall",
+        "city": "North Lisaville",
+        "state": "Rhode Island",
+        "zip": "94255"
+    },
+    "contact": {
+        "phone": "410.222.8656",
+        "servicePhone": "800095440"
+    },
+    "birthday": "2021-23-02",
+    "ip": "47.40.164.48",
+    "foo": "bar",
+    "profile": {
+        "about": "As gun authority thousand. Why purpose develop.\nTest media us good at relate need. Ball pretty vote pull.\nWatch method still night north choice. Second idea late out teach address take.",
+        "bio": "Show not edge deal because option recognize. Town property such view result on. Improve truth choice radio believe. Already clear feeling other."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}

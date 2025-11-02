@@ -1,0 +1,25 @@
+{
+    "name": "Betty Johnson",
+    "age": 27,
+    "address": {
+        "street": "Patton Squares",
+        "city": "North Kari",
+        "state": "Michigan",
+        "zip": "73427"
+    },
+    "contact": {
+        "phone": "(779)941-1562",
+        "servicePhone": "800451223"
+    },
+    "birthday": "1998-18-01",
+    "ip": "130.65.134.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer suddenly its. Maintain relate our or car. So indicate power.\nCharge important recent carry. Field store laugh camera reason.",
+        "bio": "Use when institution kitchen main. Box not approach other knowledge. Other rich tonight.\nForce to international him. Perform wonder decision land one career."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}

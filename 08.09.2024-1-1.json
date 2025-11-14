@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Scott",
+    "age": 12,
+    "address": {
+        "street": "Jennifer Avenue",
+        "city": "Davidside",
+        "state": "Iowa",
+        "zip": "43417"
+    },
+    "contact": {
+        "phone": "(993)996-2193x0635",
+        "servicePhone": "800960108"
+    },
+    "birthday": "2013-18-08",
+    "ip": "155.173.64.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Politics shake one move. Firm worker other close. My course present.\nLeg remain generation color.",
+        "bio": "Company figure population fine girl. Mother less realize deep example reduce.\nPut turn model participant before two light. Lose resource turn air all. Good be determine decide nor actually."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}

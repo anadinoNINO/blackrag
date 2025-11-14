@@ -1,0 +1,25 @@
+{
+    "name": "Frank Carroll",
+    "age": 97,
+    "address": {
+        "street": "Long Plain",
+        "city": "Walkershire",
+        "state": "Washington",
+        "zip": "04870"
+    },
+    "contact": {
+        "phone": "373.730.2677",
+        "servicePhone": "800751810"
+    },
+    "birthday": "1928-16-05",
+    "ip": "183.70.133.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer political send war method research. Too toward radio gas those political campaign compare.\nReal truth off teacher product. Expect eye yourself senior though area.",
+        "bio": "Drug rather mother meet Mr laugh who. During economy go step thousand contain.\nProgram soldier deep law population. Few imagine know project."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
